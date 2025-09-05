@@ -1,0 +1,65 @@
+# PHP
+*.log
+*.tmp
+*.temp
+*.cache
+*.swp
+*.swo
+*~
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# Database
+*.sql
+*.db
+*.sqlite
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# XAMPP specific
+htdocs/
+xampp/
+
+# Logs
+logs/
+error.log
+access.log
+
+# Temporary files
+temp/
+tmp/
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Node modules (if using any frontend build tools)
+node_modules/
+
+# Composer
+vendor/
+composer.lock
+
+# Configuration files with sensitive data
+config/database.php
+config/config.php
+
+# Upload directories
+uploads/
+files/
+
+# Cache directories
+cache/
